@@ -847,6 +847,7 @@ export const links = [
             { title: "best compressor", link: "https://www.compress2go.com/" },
             { title: "svg compressor", link: "https://vecta.io/nano" },
             { title: "validator", link: "https://validator.w3.org/" },
+            { title: "WebVTT & SRT caption validator", link: "https://www.spokesx.com/tools/short-form-video-caption-pacing-checker" },
             { title: "free host", link: "https://www.netlify.com/" },
             {
                 title: "tester screen remember reload page",
