@@ -959,6 +959,7 @@ export const links = [
                 title: "file-upload-with-preview",
                 link: "https://github.com/johndatserakis/file-upload-with-preview"
             },
+            { title: "WebGPU storm clouds", link: "https://github.com/anriku-ventures/webgpu-storm-clouds" },
             {
                 title: "datepicker",
                 link: "http://www.daterangepicker.com/"
